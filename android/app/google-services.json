@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805198938675",
+    "project_id": "catering-backend",
+    "storage_bucket": "catering-backend.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805198938675:android:c934f0acc2d992ab431946",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLU00qIHB9bSC8UNVAr4uEQT4bK1BsONw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
